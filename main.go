@@ -290,10 +290,10 @@ func performOAuthFlow(config *oauth2.Config) (*oauth2.Token, error) {
 	time.Sleep(100 * time.Millisecond)
 
 	authURL := config.AuthCodeURL("state-token", oauth2.AccessTypeOffline, oauth2.ApprovalForce)
-	fmt.Println("Opening authorization URL in browser...")
+	fmt.Fprintln(os.Stderr, "Opening authorization URL in browser...")
 
 	if err := openBrowser(authURL); err != nil {
-		fmt.Printf("Go to: %s\n", authURL)
+		fmt.Fprintf(os.Stderr, "Go to: %s\n", authURL)
 	}
 
 	var authCode string
