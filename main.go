@@ -22,7 +22,7 @@ import (
 )
 
 const (
-	version             = "0.3.0"
+	version             = "0.3.1"
 	credentialsFile     = "youtube_credentials.json"
 	clientSecretsPrefix = "client_secret_"
 	clientSecretsSuffix = ".apps.googleusercontent.com.json"
