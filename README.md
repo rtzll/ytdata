@@ -40,7 +40,7 @@ The tool auto-detects client secrets files (pattern: `client_secret_*.apps.googl
 All commands export to JSONL format (one JSON object per line):
 
 - **Liked Videos**: Complete video metadata, content details, and statistics (up to 1,000 videos [^1])
-- **Subscriptions**: Channel information including subscriber counts and statistics  
+- **Subscriptions**: Channel information including subscriber counts and statistics
 - **Playlists**: Your created playlists (not including special playlists like Watch Later, Liked Videos, etc.)
 
 [^1]: The YouTube API seems to have an undocumented limitation that restricts retrieval to approximately 1,000 liked videos, even if you have more on your account.
